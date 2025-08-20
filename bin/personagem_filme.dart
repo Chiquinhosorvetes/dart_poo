@@ -22,12 +22,12 @@ PersonagemFilme({
 @override
   String log() {
     String printResultado =
-    '''${super.log()}
-    filme: $filme
-    ator: $ator
-    dublador: $dublador
-    genero: $genero
-    ''';
-    return printResultado;
+      '''${super.log()}
+      filme: $filme
+      ator: $ator
+      dublador: $dublador
+      genero: $genero
+      ''';
+      return printResultado;
   }
 }
